@@ -1,0 +1,562 @@
+{
+ "templates": [
+  {
+   "name": "Template_GT3_AstonMartinVantage",
+   "file": "Template_GT3_AstonMartinVantage.psd",
+   "url": "Template_GT3_AstonMartinVantage.psd.gz",
+   "size": 26142886,
+   "download": 5726504,
+   "sha256": "a81126d3d87f1062aea318ed47a6fe193951f880afa4ce22d9757e074230782d",
+   "thumb": "Template_GT3_AstonMartinVantage.jpg"
+  },
+  {
+   "name": "Template_GT3_AstonMartinVantage_2025",
+   "file": "Template_GT3_AstonMartinVantage_2025.psd",
+   "url": "Template_GT3_AstonMartinVantage_2025.psd.gz",
+   "size": 21756952,
+   "download": 4461558,
+   "sha256": "9c7f677e52dc21a7f29f9b724c4afd1bd0445a029ccf634ef49d8545a18925a0",
+   "thumb": "Template_GT3_AstonMartinVantage_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_AstonMartinVantage_2025_ELMS",
+   "file": "Template_GT3_AstonMartinVantage_2025_ELMS.psd",
+   "url": "Template_GT3_AstonMartinVantage_2025_ELMS.psd.gz",
+   "size": 20962254,
+   "download": 4135109,
+   "sha256": "e267afb289505f3b13733e7e4dc5e8f4254350e629a187d9f2eac847844e560d",
+   "thumb": "Template_GT3_AstonMartinVantage_2025_ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_BMWM4LMGT3",
+   "file": "Template_GT3_BMWM4LMGT3.psd",
+   "url": "Template_GT3_BMWM4LMGT3.psd.gz",
+   "size": 37086842,
+   "download": 13862530,
+   "sha256": "4b7ab4162f52ae1aa4395345c8b2b117d7d6820e4ed756bdf3dbeb9b34849047",
+   "thumb": "Template_GT3_BMWM4LMGT3.jpg"
+  },
+  {
+   "name": "Template_GT3_BMWM4LMGT3_2025",
+   "file": "Template_GT3_BMWM4LMGT3_2025.psd",
+   "url": "Template_GT3_BMWM4LMGT3_2025.psd.gz",
+   "size": 41246822,
+   "download": 15212930,
+   "sha256": "c7e5b31213fb8558525ea63bc85a608baeeadb140ad922946312f394a675a103",
+   "thumb": "Template_GT3_BMWM4LMGT3_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_CorvetteZ06LMGT3",
+   "file": "Template_GT3_CorvetteZ06LMGT3.psd",
+   "url": "Template_GT3_CorvetteZ06LMGT3.psd.gz",
+   "size": 28722825,
+   "download": 8997541,
+   "sha256": "7e9afd72f1b334ec053c9c34059b224bb5a2aa01a76f9ac1b4f4fb1eacc088f6",
+   "thumb": "Template_GT3_CorvetteZ06LMGT3.jpg"
+  },
+  {
+   "name": "Template_GT3_CorvetteZ06LMGT3_2025",
+   "file": "Template_GT3_CorvetteZ06LMGT3_2025.psd",
+   "url": "Template_GT3_CorvetteZ06LMGT3_2025.psd.gz",
+   "size": 27904672,
+   "download": 5728574,
+   "sha256": "cfc1933efa218430089aa53ad94f10ef13c3699312bf4c45758c18a452060083",
+   "thumb": "Template_GT3_CorvetteZ06LMGT3_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_CorvetteZ06LMGT3_2025_ELMS",
+   "file": "Template_GT3_CorvetteZ06LMGT3_2025_ELMS.psd",
+   "url": "Template_GT3_CorvetteZ06LMGT3_2025_ELMS.psd.gz",
+   "size": 20726437,
+   "download": 3824292,
+   "sha256": "53487baffe6dea04e670f7d5e29538610960fa4bc8a498c439c4b28065e3a8d6",
+   "thumb": "Template_GT3_CorvetteZ06LMGT3_2025_ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_Ferrari296LMGT3",
+   "file": "Template_GT3_Ferrari296LMGT3.psd",
+   "url": "Template_GT3_Ferrari296LMGT3.psd.gz",
+   "size": 57114221,
+   "download": 24079322,
+   "sha256": "ec55ce1c1a2078906d0bd58eab6238f56d11b0e99115e6aa687314e42864a4f6",
+   "thumb": "Template_GT3_Ferrari296LMGT3.jpg"
+  },
+  {
+   "name": "Template_GT3_Ferrari296LMGT3_2025",
+   "file": "Template_GT3_Ferrari296LMGT3_2025.psd",
+   "url": "Template_GT3_Ferrari296LMGT3_2025.psd.gz",
+   "size": 28548191,
+   "download": 6149187,
+   "sha256": "b502894f382497c97e836abaf79ea789547c4b7e3d001a4bf94d21946eb07c05",
+   "thumb": "Template_GT3_Ferrari296LMGT3_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_Ferrari296LMGT3_2025_ELMS",
+   "file": "Template_GT3_Ferrari296LMGT3_2025_ELMS.psd",
+   "url": "Template_GT3_Ferrari296LMGT3_2025_ELMS.psd.gz",
+   "size": 36326691,
+   "download": 13247798,
+   "sha256": "c0c80b3fac5cdf9c4470107ee72e1d32799ad3f7e6eb442647ddc1e7a05d2a48",
+   "thumb": "Template_GT3_Ferrari296LMGT3_2025_ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_Ferrari296LMGT3_EVO_2026",
+   "file": "Template_GT3_Ferrari296LMGT3_EVO_2026.psd",
+   "url": "Template_GT3_Ferrari296LMGT3_EVO_2026.psd.gz",
+   "size": 28896905,
+   "download": 6168132,
+   "sha256": "9e003db421e78450125eb25bd92dd256de22d942688414919b0ab993095fd88e",
+   "thumb": "Template_GT3_Ferrari296LMGT3_EVO_2026.jpg"
+  },
+  {
+   "name": "Template_GT3_Ferrari296LMGT3_EVO_2026_ELMS",
+   "file": "Template_GT3_Ferrari296LMGT3_EVO_2026_ELMS.psd",
+   "url": "Template_GT3_Ferrari296LMGT3_EVO_2026_ELMS.psd.gz",
+   "size": 28552781,
+   "download": 6038404,
+   "sha256": "65f7b22da3042b2f5d91db40eb7438bc75f8c63cfe93bad977b2575e23f27294",
+   "thumb": "Template_GT3_Ferrari296LMGT3_EVO_2026_ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_FordMustangLMGT3",
+   "file": "Template_GT3_FordMustangLMGT3.psd",
+   "url": "Template_GT3_FordMustangLMGT3.psd.gz",
+   "size": 25912084,
+   "download": 5183331,
+   "sha256": "52c0da5a71a904a70eb43b3738e4a46b45a62bd13b5c2f9d622a8b1ef5ee8332",
+   "thumb": "Template_GT3_FordMustangLMGT3.jpg"
+  },
+  {
+   "name": "Template_GT3_FordMustangLMGT3_2025",
+   "file": "Template_GT3_FordMustangLMGT3_2025.psd",
+   "url": "Template_GT3_FordMustangLMGT3_2025.psd.gz",
+   "size": 26636483,
+   "download": 5472896,
+   "sha256": "9eaadf658274cf6bdd6481e84f8c9197609a095f321c7e1792016101b9f19974",
+   "thumb": "Template_GT3_FordMustangLMGT3_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_FordMustang_EVO_LMGT3",
+   "file": "Template_GT3_FordMustang_EVO_LMGT3.psd",
+   "url": "Template_GT3_FordMustang_EVO_LMGT3.psd.gz",
+   "size": 18787206,
+   "download": 3721339,
+   "sha256": "a765e8320ca62e08c9c7047d6104c43257d9be58e6eff4ec50f46223850e8493",
+   "thumb": "Template_GT3_FordMustang_EVO_LMGT3.jpg"
+  },
+  {
+   "name": "Template_GT3_LamborghiniHuracan",
+   "file": "Template_GT3_LamborghiniHuracan.psd",
+   "url": "Template_GT3_LamborghiniHuracan.psd.gz",
+   "size": 23275497,
+   "download": 5320639,
+   "sha256": "aad4046a43b2f3447b5f033c9ca5122c06173c72507a2bdd73974f974712c20a",
+   "thumb": "Template_GT3_LamborghiniHuracan.jpg"
+  },
+  {
+   "name": "Template_GT3_LexusRCF",
+   "file": "Template_GT3_LexusRCF.psd",
+   "url": "Template_GT3_LexusRCF.psd.gz",
+   "size": 55371225,
+   "download": 22667821,
+   "sha256": "1891610ac229d27f96149c66905f12f5bd9aaeee03e7cd44f0dbb7a18abb1d50",
+   "thumb": "Template_GT3_LexusRCF.jpg"
+  },
+  {
+   "name": "Template_GT3_LexusRCF_2025",
+   "file": "Template_GT3_LexusRCF_2025.psd",
+   "url": "Template_GT3_LexusRCF_2025.psd.gz",
+   "size": 55388299,
+   "download": 22936864,
+   "sha256": "27befd76b5ceebff0645360b69a06d219b56bf1a744b55e27ec3d16830c1a7ea",
+   "thumb": "Template_GT3_LexusRCF_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_McLaren720EVO",
+   "file": "Template_GT3_McLaren720EVO.psd",
+   "url": "Template_GT3_McLaren720EVO.psd.gz",
+   "size": 25508272,
+   "download": 5469824,
+   "sha256": "49eccb30ecf667d9b1cc38a8829ef9d9bacb670063f90371466db55882f0725e",
+   "thumb": "Template_GT3_McLaren720EVO.jpg"
+  },
+  {
+   "name": "Template_GT3_McLaren720EVO_2025 _ELMS",
+   "file": "Template_GT3_McLaren720EVO_2025 _ELMS.psd",
+   "url": "Template_GT3_McLaren720EVO_2025__ELMS.psd.gz",
+   "size": 24776806,
+   "download": 5121270,
+   "sha256": "ba70c01ad96d161f6a4b024588ef7d3e2a46573ebab293f02822b9bba6d22eba",
+   "thumb": "Template_GT3_McLaren720EVO_2025__ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_McLaren720EVO_2025",
+   "file": "Template_GT3_McLaren720EVO_2025.psd",
+   "url": "Template_GT3_McLaren720EVO_2025.psd.gz",
+   "size": 26272155,
+   "download": 5624887,
+   "sha256": "193d00785fa70a1168834000162ed91c9c5ee529a846db2af8b924181547b0c1",
+   "thumb": "Template_GT3_McLaren720EVO_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_MercedesAMG_2025",
+   "file": "Template_GT3_MercedesAMG_2025.psd",
+   "url": "Template_GT3_MercedesAMG_2025.psd.gz",
+   "size": 26061040,
+   "download": 4861432,
+   "sha256": "58341469c7a2d31be7b7fa4e0bad6f532307f5096100b3363e9f88dccdc20abb",
+   "thumb": "Template_GT3_MercedesAMG_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_MercedesAMG_2025_ELMS",
+   "file": "Template_GT3_MercedesAMG_2025_ELMS.psd",
+   "url": "Template_GT3_MercedesAMG_2025_ELMS.psd.gz",
+   "size": 24824983,
+   "download": 4385068,
+   "sha256": "a8168986fee2938c889221a90a0235c69a6e7774735943c46c93d8294bc48764",
+   "thumb": "Template_GT3_MercedesAMG_2025_ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_Porsche911LMGT3R",
+   "file": "Template_GT3_Porsche911LMGT3R.psd",
+   "url": "Template_GT3_Porsche911LMGT3R.psd.gz",
+   "size": 24531514,
+   "download": 5042880,
+   "sha256": "22d85b6d5841bbe81345e48a545272bdf529bb114dfbc2038682a02ed97b89e9",
+   "thumb": "Template_GT3_Porsche911LMGT3R.jpg"
+  },
+  {
+   "name": "Template_GT3_Porsche911LMGT3R_2025",
+   "file": "Template_GT3_Porsche911LMGT3R_2025.psd",
+   "url": "Template_GT3_Porsche911LMGT3R_2025.psd.gz",
+   "size": 25529318,
+   "download": 5263993,
+   "sha256": "cc171ec0155062b4dd343ddd27cc0ce601c389c7a0d20a05cb46184944f0639d",
+   "thumb": "Template_GT3_Porsche911LMGT3R_2025.jpg"
+  },
+  {
+   "name": "Template_GT3_Porsche911LMGT3R_2025_ELMS",
+   "file": "Template_GT3_Porsche911LMGT3R_2025_ELMS.psd",
+   "url": "Template_GT3_Porsche911LMGT3R_2025_ELMS.psd.gz",
+   "size": 24325451,
+   "download": 4922629,
+   "sha256": "8940e4f2ea1b651889f413cd76944a85e8d98bd48920d566a370aa270b1ceee8",
+   "thumb": "Template_GT3_Porsche911LMGT3R_2025_ELMS.jpg"
+  },
+  {
+   "name": "Template_GT3_Porsche911LMGT3R_2026",
+   "file": "Template_GT3_Porsche911LMGT3R_2026.psd",
+   "url": "Template_GT3_Porsche911LMGT3R_2026.psd.gz",
+   "size": 21893814,
+   "download": 3492456,
+   "sha256": "2ae032fd267b3ecb2b3fefe5ad3029c2d9a73f43b0fedf9892952982e7e590cf",
+   "thumb": "Template_GT3_Porsche911LMGT3R_2026.jpg"
+  },
+  {
+   "name": "Template_GTE_AstonMartinVantage",
+   "file": "Template_GTE_AstonMartinVantage.psd",
+   "url": "Template_GTE_AstonMartinVantage.psd.gz",
+   "size": 215110443,
+   "download": 49442191,
+   "sha256": "0d3abc3e334686cf953d2a24156d6a30078305a3a9eb760e7b126d32a627cae2",
+   "thumb": "Template_GTE_AstonMartinVantage.jpg"
+  },
+  {
+   "name": "Template_GTE_CorvetteC8R",
+   "file": "Template_GTE_CorvetteC8R.psd",
+   "url": "Template_GTE_CorvetteC8R.psd.gz",
+   "size": 125561916,
+   "download": 19731559,
+   "sha256": "ec0c49b2b69490a80c62aa96d88b976df0cec9516b6138fbf658fc2111007d3a",
+   "thumb": "Template_GTE_CorvetteC8R.jpg"
+  },
+  {
+   "name": "Template_GTE_Ferrari488",
+   "file": "Template_GTE_Ferrari488.psd",
+   "url": "Template_GTE_Ferrari488.psd.gz",
+   "size": 80691990,
+   "download": 14407274,
+   "sha256": "65795b33787d44dd8d92c1c250ffc85bc42e335f395bd29c9c5b1f97728e7c25",
+   "thumb": "Template_GTE_Ferrari488.jpg"
+  },
+  {
+   "name": "Template_GTE_PorscheRSR",
+   "file": "Template_GTE_PorscheRSR.psd",
+   "url": "Template_GTE_PorscheRSR.psd.gz",
+   "size": 57236992,
+   "download": 7082299,
+   "sha256": "1d7ebf414b36fe84059ae8d4a065e1d471fbe03ed3e82bc5c9c40d34e42cf214",
+   "thumb": "Template_GTE_PorscheRSR.jpg"
+  },
+  {
+   "name": "Template_HYPER_AlpineA424",
+   "file": "Template_HYPER_AlpineA424.psd",
+   "url": "Template_HYPER_AlpineA424.psd.gz",
+   "size": 51177535,
+   "download": 19806244,
+   "sha256": "cb34399737f9a8e63d1d59473d02fa8c70f534f0f4f5c1871966ba34b40fe3be",
+   "thumb": "Template_HYPER_AlpineA424.jpg"
+  },
+  {
+   "name": "Template_HYPER_AlpineA424_2026",
+   "file": "Template_HYPER_AlpineA424_2026.psd",
+   "url": "Template_HYPER_AlpineA424_2026.psd.gz",
+   "size": 22401254,
+   "download": 4789118,
+   "sha256": "06a623d50a7d52d74820b45add1c2765396a8c67b947149d80f93b7e5940cc1e",
+   "thumb": "Template_HYPER_AlpineA424_2026.jpg"
+  },
+  {
+   "name": "Template_HYPER_AstonMartinValkyrie",
+   "file": "Template_HYPER_AstonMartinValkyrie.psd",
+   "url": "Template_HYPER_AstonMartinValkyrie.psd.gz",
+   "size": 54466538,
+   "download": 23906046,
+   "sha256": "a2bddc173e545f5c477d3be105ff8486376a4093c72d90a0030d8e3ca448e80e",
+   "thumb": "Template_HYPER_AstonMartinValkyrie.jpg"
+  },
+  {
+   "name": "Template_HYPER_BMWMHybrid",
+   "file": "Template_HYPER_BMWMHybrid.psd",
+   "url": "Template_HYPER_BMWMHybrid.psd.gz",
+   "size": 25960943,
+   "download": 4703977,
+   "sha256": "1151feed1c00bca3e59e8b695817b619b8aa9e7c98cd18c9009b27d456e3de74",
+   "thumb": "Template_HYPER_BMWMHybrid.jpg"
+  },
+  {
+   "name": "Template_HYPER_BMWMHybrid_EVO",
+   "file": "Template_HYPER_BMWMHybrid_EVO.psd",
+   "url": "Template_HYPER_BMWMHybrid_EVO.psd.gz",
+   "size": 28108114,
+   "download": 5076508,
+   "sha256": "f0164f95fb26f016e9cfc21a469fa4b1fa064908280a0e8a76600a1cc184762d",
+   "thumb": "Template_HYPER_BMWMHybrid_EVO.jpg"
+  },
+  {
+   "name": "Template_HYPER_CadillacVSeries",
+   "file": "Template_HYPER_CadillacVSeries.psd",
+   "url": "Template_HYPER_CadillacVSeries.psd.gz",
+   "size": 193221325,
+   "download": 32166345,
+   "sha256": "2b67b4816e0036d20c6d056448a312c5b91dca124a181e489742ac2c484b96c9",
+   "thumb": "Template_HYPER_CadillacVSeries.jpg"
+  },
+  {
+   "name": "Template_HYPER_CadillacVSeries_EVO_2026",
+   "file": "Template_HYPER_CadillacVSeries_EVO_2026.psd",
+   "url": "Template_HYPER_CadillacVSeries_EVO_2026.psd.gz",
+   "size": 60423853,
+   "download": 20996830,
+   "sha256": "d46e08e9360dbf9d291f87b25b5fb444f5bd8673275b5ed701fc48df0c0b8d63",
+   "thumb": "Template_HYPER_CadillacVSeries_EVO_2026.jpg"
+  },
+  {
+   "name": "Template_HYPER_Ferrari499P",
+   "file": "Template_HYPER_Ferrari499P.psd",
+   "url": "Template_HYPER_Ferrari499P.psd.gz",
+   "size": 68422889,
+   "download": 32869358,
+   "sha256": "50c30854d1736a9cddb54f43ceae44e5b1a96da300df9daa1ec160f13901de5c",
+   "thumb": "Template_HYPER_Ferrari499P.jpg"
+  },
+  {
+   "name": "Template_HYPER_Ferrari499P_2025",
+   "file": "Template_HYPER_Ferrari499P_2025.psd",
+   "url": "Template_HYPER_Ferrari499P_2025.psd.gz",
+   "size": 44087562,
+   "download": 16389370,
+   "sha256": "df77d7271e74ec960b0c44f7445d2d9659dd1ca87415b8254c13dce0a0ba02d4",
+   "thumb": "Template_HYPER_Ferrari499P_2025.jpg"
+  },
+  {
+   "name": "Template_HYPER_GenesisGMR001",
+   "file": "Template_HYPER_GenesisGMR001.psd",
+   "url": "Template_HYPER_GenesisGMR001.psd.gz",
+   "size": 28848929,
+   "download": 5953577,
+   "sha256": "09344fd80e984dbacdc9cb2527eea5473a4d6ef1a0d6f844df8433104f18b5d2",
+   "thumb": "Template_HYPER_GenesisGMR001.jpg"
+  },
+  {
+   "name": "Template_HYPER_GlickenhausSCG007",
+   "file": "Template_HYPER_GlickenhausSCG007.psd",
+   "url": "Template_HYPER_GlickenhausSCG007.psd.gz",
+   "size": 340941728,
+   "download": 35789956,
+   "sha256": "d6c686ac837f3d079c229d9d34ed0e9c98ea763b5f1ff165694592c5a8268a11",
+   "thumb": "Template_HYPER_GlickenhausSCG007.jpg"
+  },
+  {
+   "name": "Template_HYPER_IsottaFraschiniTipo6",
+   "file": "Template_HYPER_IsottaFraschiniTipo6.psd",
+   "url": "Template_HYPER_IsottaFraschiniTipo6.psd.gz",
+   "size": 41838951,
+   "download": 12334346,
+   "sha256": "0378b9760a4b20e1009c364ef4382f5e1bebd3a98bc21bd299ee6aaff182b56d",
+   "thumb": "Template_HYPER_IsottaFraschiniTipo6.jpg"
+  },
+  {
+   "name": "Template_HYPER_LamborghiniSC63",
+   "file": "Template_HYPER_LamborghiniSC63.psd",
+   "url": "Template_HYPER_LamborghiniSC63.psd.gz",
+   "size": 25572085,
+   "download": 4888565,
+   "sha256": "97e687ae99fe8b14be13a44d4d7d112c4c6884a975d68eb2aa20ef46a87389d5",
+   "thumb": "Template_HYPER_LamborghiniSC63.jpg"
+  },
+  {
+   "name": "Template_HYPER_Peugeot9x8_2023",
+   "file": "Template_HYPER_Peugeot9x8_2023.psd",
+   "url": "Template_HYPER_Peugeot9x8_2023.psd.gz",
+   "size": 63066642,
+   "download": 8642739,
+   "sha256": "22e1d0575dc8eab0b9aa7d65ef1e65ce32cfb7a71a43c13da6bbdd4731183a15",
+   "thumb": "Template_HYPER_Peugeot9x8_2023.jpg"
+  },
+  {
+   "name": "Template_HYPER_Peugeot9x8_2024",
+   "file": "Template_HYPER_Peugeot9x8_2024.psd",
+   "url": "Template_HYPER_Peugeot9x8_2024.psd.gz",
+   "size": 34168758,
+   "download": 11327394,
+   "sha256": "ab269ad6128858d590a3a53657979f4c38dd309e89fc183ab2f71b480648292e",
+   "thumb": "Template_HYPER_Peugeot9x8_2024.jpg"
+  },
+  {
+   "name": "Template_HYPER_Peugeot9x8_2026",
+   "file": "Template_HYPER_Peugeot9x8_2026.psd",
+   "url": "Template_HYPER_Peugeot9x8_2026.psd.gz",
+   "size": 20422627,
+   "download": 3568556,
+   "sha256": "3d4674f02ab9c43569cf6dc3f6f17fa3cc39ba3c3244bd5aed371962b52e637b",
+   "thumb": "Template_HYPER_Peugeot9x8_2026.jpg"
+  },
+  {
+   "name": "Template_HYPER_Porsche963",
+   "file": "Template_HYPER_Porsche963.psd",
+   "url": "Template_HYPER_Porsche963.psd.gz",
+   "size": 217369091,
+   "download": 50750204,
+   "sha256": "b24cba943b3253f2e1152ecd60949f643d9689b0c3f0e528e3bceb57249ae23c",
+   "thumb": "Template_HYPER_Porsche963.jpg"
+  },
+  {
+   "name": "Template_HYPER_Porsche963_2025",
+   "file": "Template_HYPER_Porsche963_2025.psd",
+   "url": "Template_HYPER_Porsche963_2025.psd.gz",
+   "size": 220102716,
+   "download": 53584187,
+   "sha256": "71fe3b17c2edb5e5484211ce2a88f48a8b7ae2db863edb9207134365f7d0e8b2",
+   "thumb": "Template_HYPER_Porsche963_2025.jpg"
+  },
+  {
+   "name": "Template_HYPER_ToyotaGR010",
+   "file": "Template_HYPER_ToyotaGR010.psd",
+   "url": "Template_HYPER_ToyotaGR010.psd.gz",
+   "size": 454965912,
+   "download": 45794032,
+   "sha256": "eff0bd7fe0e9e2e556d8b0074f687a5b57c8d16cabfb936ec76ed26a37a6a4f1",
+   "thumb": "Template_HYPER_ToyotaGR010.jpg"
+  },
+  {
+   "name": "Template_HYPER_ToyotaGR010_2025",
+   "file": "Template_HYPER_ToyotaGR010_2025.psd",
+   "url": "Template_HYPER_ToyotaGR010_2025.psd.gz",
+   "size": 455235633,
+   "download": 45826980,
+   "sha256": "c86a9c39c00e480d4a037d94cdbca61cbd98db0b2e9aa1e23d2b6ef4c984be35",
+   "thumb": "Template_HYPER_ToyotaGR010_2025.jpg"
+  },
+  {
+   "name": "Template_HYPER_ToyotaTR010_2026",
+   "file": "Template_HYPER_ToyotaTR010_2026.psd",
+   "url": "Template_HYPER_ToyotaTR010_2026.psd.gz",
+   "size": 27418901,
+   "download": 5899152,
+   "sha256": "c6058ccbfea685f2a82c56e983aea8229787ec7dbf260dc5512d66f6651a7676",
+   "thumb": "Template_HYPER_ToyotaTR010_2026.jpg"
+  },
+  {
+   "name": "Template_HYPER_Vanwall680",
+   "file": "Template_HYPER_Vanwall680.psd",
+   "url": "Template_HYPER_Vanwall680.psd.gz",
+   "size": 139678827,
+   "download": 14784070,
+   "sha256": "3ca382314619e7bbc6a4f0c847b8ae5f8ef21bba36a632d6dc7025075b61fec9",
+   "thumb": "Template_HYPER_Vanwall680.jpg"
+  },
+  {
+   "name": "Template_IC_CamaroZL1_2023",
+   "file": "Template_IC_CamaroZL1_2023.psd",
+   "url": "Template_IC_CamaroZL1_2023.psd.gz",
+   "size": 63526978,
+   "download": 28709482,
+   "sha256": "ce09543c6f30d7887fd3d24b7e9ef229caf881bb1b081c27a10ff304045b5bc8",
+   "thumb": "Template_IC_CamaroZL1_2023.jpg"
+  },
+  {
+   "name": "Template_LMP2_Oreca07",
+   "file": "Template_LMP2_Oreca07.psd",
+   "url": "Template_LMP2_Oreca07.psd.gz",
+   "size": 23078449,
+   "download": 3851301,
+   "sha256": "2e6dbe4c382575b57617af4075ef648d595d53d80a38015b85162a4122c15080",
+   "thumb": "Template_LMP2_Oreca07.jpg"
+  },
+  {
+   "name": "Template_LMP2_Oreca07_2025",
+   "file": "Template_LMP2_Oreca07_2025.psd",
+   "url": "Template_LMP2_Oreca07_2025.psd.gz",
+   "size": 28084945,
+   "download": 5628335,
+   "sha256": "570c7ab36f2700cdbde5f24a9dae1a0e3cdf58ea2702e77269f41cd0474bc4bb",
+   "thumb": "Template_LMP2_Oreca07_2025.jpg"
+  },
+  {
+   "name": "Template_LMP2_Oreca07_ELMS_2025",
+   "file": "Template_LMP2_Oreca07_ELMS_2025.psd",
+   "url": "Template_LMP2_Oreca07_ELMS_2025.psd.gz",
+   "size": 25418848,
+   "download": 5065100,
+   "sha256": "80dbd463666c3d688c7054e630e1ce078a759cae39f30011a77716a3a840bff3",
+   "thumb": "Template_LMP2_Oreca07_ELMS_2025.jpg"
+  },
+  {
+   "name": "Template_LMP3_ADESS_AD25",
+   "file": "Template_LMP3_ADESS_AD25.psd",
+   "url": "Template_LMP3_ADESS_AD25.psd.gz",
+   "size": 22910437,
+   "download": 3797621,
+   "sha256": "cf037bee070fe3035bd2d094f071d3cfbc2457314abaef2b019cb621edf1ada6",
+   "thumb": "Template_LMP3_ADESS_AD25.jpg"
+  },
+  {
+   "name": "Template_LMP3_Duqueine_D09",
+   "file": "Template_LMP3_Duqueine_D09.psd",
+   "url": "Template_LMP3_Duqueine_D09.psd.gz",
+   "size": 32678648,
+   "download": 6704865,
+   "sha256": "48d14591f8b525cbf7b91b5702985055e37e62c63ed8797c1ccd2d95d92617dc",
+   "thumb": "Template_LMP3_Duqueine_D09.jpg"
+  },
+  {
+   "name": "Template_LMP3_Ginetta_G61Evo",
+   "file": "Template_LMP3_Ginetta_G61Evo.psd",
+   "url": "Template_LMP3_Ginetta_G61Evo.psd.gz",
+   "size": 30114603,
+   "download": 6132162,
+   "sha256": "aafbe3942412e03ffc6941f794a6351936b666ea5d2dfe11bb56714bc9001c29",
+   "thumb": "Template_LMP3_Ginetta_G61Evo.jpg"
+  },
+  {
+   "name": "Template_LMP3_Ligier_JSP325",
+   "file": "Template_LMP3_Ligier_JSP325.psd",
+   "url": "Template_LMP3_Ligier_JSP325.psd.gz",
+   "size": 25470932,
+   "download": 4399656,
+   "sha256": "349eb2b4c8a75494b9fa0d15cf1b4624e4282656c5d25fe3fa7948ebd5c309e8",
+   "thumb": "Template_LMP3_Ligier_JSP325.jpg"
+  }
+ ]
+}

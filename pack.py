@@ -1,4 +1,4 @@
-"""Packs a folder of LMU livery templates for a release.
+"""Packs a folder of LMU livery templates for templates/.
 
 python3 pack.py <folder with the .psd files> <output folder> [--thumbs <folder with <name>.png>]
 
